@@ -1,0 +1,31 @@
+{
+  "name": "automations-ugc-video-ads-skills",
+  "displayName": "UGC Video Ads Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "17 practical skills for authentic user-generated content (UGC) video ads, creator briefs, first-three-second hooks, scripts, product demonstrations, testimonials, vertical 9:16 production, captions, editing, creative variants, testing, measurement, localization and compliance. Instruction-only; no built-in publishing, recording, or media generation.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/ugc-video-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "UGC",
+    "UGC video ads",
+    "user-generated content",
+    "video ads",
+    "creator marketing",
+    "TikTok ads",
+    "Instagram Reels",
+    "Facebook video ads",
+    "YouTube Shorts",
+    "creative briefs",
+    "video hooks",
+    "video scripts",
+    "ad creative testing",
+    "short-form video",
+    "Agent Skills"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
